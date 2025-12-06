@@ -1,0 +1,7 @@
+{
+  "IP": "localhost",
+  "PORT": 5001,
+  "SECRET_KEY": "",
+  "MAIN_URL": "http://<ip>:5000",
+  "MAIN_SECRET_KEY": ""
+}
